@@ -124,7 +124,7 @@ object HubViewSpec {
   val linkUrl      = "test-host-config/senior-accounting-officer/submission/template/guidance/make-a-submission"
   val linkUrl2     = "test-host-config/senior-accounting-officer/submission"
 
-  private val nonCombinedText = Seq("You can start a new submission. Submit a notification or a certificate.")
+  private val nonCombinedText = Seq("You’ll need to provide both a notification and a certificate.")
   private val combinedText    = Seq(
     "You can start a new submission. Submit a notification, a certificate, or both at the same time."
   )
