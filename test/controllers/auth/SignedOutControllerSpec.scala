@@ -17,6 +17,7 @@
 package controllers.auth
 
 import base.SpecBase
+import org.jsoup.Jsoup
 import org.scalatest.wordspec.AnyWordSpec
 import play.api.http.Status
 import play.api.i18n.{Messages, MessagesApi}
@@ -37,6 +38,18 @@ class SignedOutControllerSpec extends SpecBase {
     "return 200" in {
       val result = controller.onPageLoad()(fakeRequest)
       status(result) mustBe Status.OK
+    }
+
+    "render signed-out content and a sign-in link" in {
+      val result = controller.onPageLoad()(fakeRequest)
+      val doc    = Jsoup.parse(contentAsString(result))
+
+      doc.title() must include("You have signed out")
+      doc.select("h1").text() mustBe "You have signed out"
+      doc.select("main").text() must include("You can sign in again to use this service.")
+      val signIn = doc.select("a.govuk-button")
+      signIn.text() mustBe "Sign in"
+      signIn.attr("href") mustBe controllers.routes.IndexController.onPageLoad().url
     }
 
     "return HTML" in {
