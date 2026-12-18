@@ -1,6 +1,6 @@
 service.name = Hysbysiad a thystysgrif yr Uwch-swyddog Cyfrifyddu
 site.govuk = GOV.UK
-error.title.prefix = Error:
+error.title.prefix = Gwall:
 
 noEnrollment.title = You do not have access to this service
 noEnrollment.heading = You do not have access to this service
@@ -53,16 +53,16 @@ hub.dashboard.certificationDetails.section.row.link.notPresentYet = Not present 
 hub.dashboard.link.manageContactDetails.text = Manage contact details
 hub.dashboard.link.manageCompanyDetails.text = Manage company details
 
-pageNotFound.title = Error: Page not found
-pageNotFound.heading = Page not found
-pageNotFound.paragraph1 = If you typed the web address, check it is correct.
-pageNotFound.paragraph2 = If you pasted the web address, check you copied the entire address.
-pageNotFound.paragraph3WithLink = If the web address is correct or you selected a link or button, contact your Customer Compliance Manager (CCM) if you have one, or email <a href="mailto:wmbc.saomailbox@hmrc.gov.uk" class="govuk-link">wmbc.saomailbox@hmrc.gov.uk</a> for support.
+pageNotFound.title = Gwall: Heb ddod o hyd i’r dudalen
+pageNotFound.heading = Heb ddod o hyd i’r dudalen
+pageNotFound.paragraph1 = Os gwnaethoch deipio’r cyfeiriad gwe, gwiriwch ei fod yn gywir.
+pageNotFound.paragraph2 = Os gwnaethoch ludo’r cyfeiriad gwe, gwiriwch eich bod wedi copïo’r cyfeiriad yn llawn.
+pageNotFound.paragraph3WithLink = Os yw cyfeiriad y wefan yn gywir neu os ydych wedi dewis cysylltiad neu fotwm, cysylltwch â’ch Rheolwr Cydymffurfiad Cwsmeriaid (CCM) os oes gennych un, neu e-bostiwch <a href="mailto:wmbc.saomailbox@hmrc.gov.uk" class="govuk-link">wmbc.saomailbox@hmrc.gov.uk</a> am gymorth.
 
-unexpectedError.title = Error: Sorry, there is a problem with the service
-unexpectedError.heading = Sorry, there is a problem with the service
-unexpectedError.paragraph1 = Try again later.
-unexpectedError.paragraph2WithLink = Contact your Customer Compliance Manager (CCM) if you have one, or email <a href="mailto:wmbc.saomailbox@hmrc.gov.uk" class="govuk-link">wmbc.saomailbox@hmrc.gov.uk</a> for support.
+unexpectedError.title = Gwall: Mae’n ddrwg gennym – mae problem gyda’r gwasanaeth
+unexpectedError.heading = Mae’n ddrwg gennym – mae problem gyda’r gwasanaeth
+unexpectedError.paragraph1 = Rhowch gynnig arall arni yn nes ymlaen.
+unexpectedError.paragraph2WithLink = Os yw’r broblem yn parhau, defnyddiwch y cysylltiad isod i gael cymorth.
 
 betaBanner.tag = Beta
 betaBanner.paragraph = Gwasanaeth newydd yw hwn. Rydym yn dal i fod yn gweithio ar ffyrdd i’w wella.
